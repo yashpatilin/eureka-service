@@ -135,13 +135,6 @@ eureka:
       defaultZone: http://localhost:8761/eureka/
 ```
 
----
-
-## 📖 Dependencies
-
-- Spring Boot Starter Web
-- Spring Cloud Starter Netflix Eureka Server
-- Spring Boot Actuator
 
 ---
 
